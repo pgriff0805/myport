@@ -1,0 +1,16 @@
+body {
+  background-color: rgb(182, 214, 156);
+  font-family: times new roman, serif;
+  margin: 30px;
+}
+
+h1 {
+  color: rgb(186, 100, 194);
+}
+h2 {
+  color: rgb(186, 100, 194);
+}
+p {
+  color:cadetblue;
+  font-size: 18px;
+}
